@@ -1,0 +1,2 @@
+rm "txt" 刪除 git rm "txt"刪除並保存刪除的動作(rm + add)
+git rm "txt" --cached 解除監控(不再受git影響，但不會刪除檔案)
